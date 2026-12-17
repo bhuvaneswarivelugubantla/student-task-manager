@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>My Student Task Manager</h1>
+
+    <p>Organize your daily study tasks!</p>
+
+    <div class="task-container">
+
+        <input type="text" id="taskInput"
+        placeholder="Enter your task">
+
+        <button id="addTaskBtn">Add Task</button>
+
+        <div class="task-stats">
+    <p>Total Tasks: <span id="totalTasks">0</span></p>
+    <p>Completed: <span id="completedTasks">0</span></p>
+    <p>Pending: <span id="pendingTasks">0</span></p>
+</div>
+<div class="task-filters">
+    <button id="allBtn">All</button>
+    <button id="completedBtn">Completed</button>
+    <button id="pendingBtn">Pending</button>
+</div>
+<ul id="taskList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

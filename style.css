@@ -1,0 +1,72 @@
+body {
+    background: #f0f4ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+h1 {
+    color: #3155a6;
+    font-size: 38px;
+}
+
+p {
+    color: #555;
+    font-size: 19px;
+}
+
+.task-container {
+    background: white;
+    max-width: 500px;
+    margin: 35px auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+
+input[type="text"] {
+    padding: 13px;
+    width: 65%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    padding: 13px 18px;
+    background: #3155a6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 5px;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: #f7f8ff;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+#taskList li span {
+    flex: 1;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+#taskList li button {
+    background: #e05252;
+}
