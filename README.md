@@ -21,3 +21,6 @@ A simple and user-friendly Student Task Manager built using HTML, CSS, and JavaS
 
 ## Author
 Bhuvaneswari
+## Live Website
+
+[Click here to open Student Task Manager](https://bhuvaneswarivelugubantla.github.io/student-task-manager/)
